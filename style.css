@@ -1,0 +1,44 @@
+/* Colors: dark teal #095c6b, teal #0b7285, light teal #e6f4f6, gold #e8a900 */
+
+/* ===== page ===== */
+body { background-color: #e6f4f6; font-family: Arial; color: #243b40; }
+
+/* ===== header ===== */
+header { background-color: #0b7285; color: white; text-align: center; padding: 15px; }
+header img { width: 70px; }
+header b { font-size: 30px; }
+
+/* ===== nav ===== */
+nav { background-color: #095c6b; text-align: center; padding: 10px; }
+nav a { color: white; }
+
+/* ===== main ===== */
+main { background-color: white; width: 80%; margin: auto; padding: 20px; border: 2px solid #0b7285; }
+h1 { color: #0b7285; font-size: 34px; border-bottom: 3px solid #e8a900; }
+h2 { color: #095c6b; }
+h3 { color: #0b7285; }
+h4 { color: #095c6b; }
+mark { background-color: #ffe9a8; color: #095c6b; }
+del { color: #8a8a8a; }
+ins { color: #0b7285; font-weight: bold; }
+hr { color: #0b7285; }
+a { color: #0b7285; }
+dt { color: #0b7285; font-weight: bold; }
+
+/* ===== aside / section ===== */
+aside { background-color: #e6f4f6; border: 2px solid #0b7285; border-left: 8px solid #e8a900; padding: 10px; }
+section { padding: 10px; }
+article { padding: 10px; }
+
+/* ===== table ===== */
+caption { color: #095c6b; font-weight: bold; }
+th { background-color: #0b7285; color: white; }
+td { background-color: white; color: #243b40; }
+
+/* ===== form ===== */
+fieldset { border: 2px solid #0b7285; margin-bottom: 15px; background-color: #f4fbfb; }
+legend { color: #0b7285; font-weight: bold; }
+
+/* ===== footer ===== */
+footer { background-color: #095c6b; color: white; text-align: center; padding: 15px; }
+footer a { color: #ffe9a8; }
